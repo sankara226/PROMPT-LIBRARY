@@ -25,8 +25,17 @@ See [TEMPLATE.md](TEMPLATE.md) to write your own prompt using this structure.
 | | [Structured Data Extraction](04-few-shot-examples/data-extraction.md) | Pulls structured JSON fields out of unstructured text |
 | | [Urgency Scoring](04-few-shot-examples/urgency-scoring.md) | Scores tasks/issues by real priority, not reporter tone |
 | | [Product Category Tagging](04-few-shot-examples/category-tagging.md) | Tags e-commerce listings by category and sub-category |
+| [05 · Chain-of-Thought](05-chain-of-thought/) | [Comparative Analysis](05-chain-of-thought/analysis-template.md) | Compares multiple options systematically and recommends one |
+| | [Debugging](05-chain-of-thought/debugging-template.md) | Walks through root-cause analysis before proposing a fix |
+| | [Decision-Making](05-chain-of-thought/decision-making-template.md) | Works through a go/no-go decision with explicit trade-offs |
+| | [Technical Evaluation](05-chain-of-thought/technical-evaluation-template.md) | Assesses a tool/library/architecture against your requirements |
+| | [Data Interpretation](05-chain-of-thought/data-interpretation-template.md) | Reasons from raw metrics to a supported conclusion |
 
 Few-shot prompts ensure consistent, reliable outputs for automation tasks.
+
+### 05-Chain-of-Thought Reasoning
+Templates for step-by-step analysis and decision-making.
+[05-chain-of-thought/](05-chain-of-thought/)
 
 ## How to use a prompt
 
@@ -56,10 +65,17 @@ prompt-library/
 ├── 03-career-transition/
 │   ├── portfolio-planning.md
 │   └── cover-letter.md
-└── 04-few-shot-examples/
-    ├── email-classification.md
-    ├── sentiment-extraction.md
-    ├── data-extraction.md
-    ├── urgency-scoring.md
-    └── category-tagging.md
+├── 04-few-shot-examples/
+│   ├── email-classification.md
+│   ├── sentiment-extraction.md
+│   ├── data-extraction.md
+│   ├── urgency-scoring.md
+│   └── category-tagging.md
+└── 05-chain-of-thought/
+    ├── README.md
+    ├── analysis-template.md
+    ├── debugging-template.md
+    ├── decision-making-template.md
+    ├── technical-evaluation-template.md
+    └── data-interpretation-template.md
 ```
