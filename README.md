@@ -20,6 +20,13 @@ See [TEMPLATE.md](TEMPLATE.md) to write your own prompt using this structure.
 | | [SQL Query Builder](02-data-analysis/sql-query-builder.md) | Turns a plain-English question into a query against your real schema |
 | [03 · Career Transition](03-career-transition/) | [Portfolio Planning](03-career-transition/portfolio-planning.md) | Sequences 3 scoped portfolio projects toward a target role |
 | | [Cover Letter](03-career-transition/cover-letter.md) | Job-specific cover letter tied to real experience, not filler |
+| [04 · Few-Shot Examples](04-few-shot-examples/) | [Email Classification](04-few-shot-examples/email-classification.md) | Classifies customer emails into routing categories |
+| | [Sentiment + Topic Extraction](04-few-shot-examples/sentiment-extraction.md) | Extracts sentiment and the topic driving it from a review |
+| | [Structured Data Extraction](04-few-shot-examples/data-extraction.md) | Pulls structured JSON fields out of unstructured text |
+| | [Urgency Scoring](04-few-shot-examples/urgency-scoring.md) | Scores tasks/issues by real priority, not reporter tone |
+| | [Product Category Tagging](04-few-shot-examples/category-tagging.md) | Tags e-commerce listings by category and sub-category |
+
+Few-shot prompts ensure consistent, reliable outputs for automation tasks.
 
 ## How to use a prompt
 
@@ -46,7 +53,13 @@ prompt-library/
 ├── 02-data-analysis/
 │   ├── csv-cleaning.md
 │   └── sql-query-builder.md
-└── 03-career-transition/
-    ├── portfolio-planning.md
-    └── cover-letter.md
+├── 03-career-transition/
+│   ├── portfolio-planning.md
+│   └── cover-letter.md
+└── 04-few-shot-examples/
+    ├── email-classification.md
+    ├── sentiment-extraction.md
+    ├── data-extraction.md
+    ├── urgency-scoring.md
+    └── category-tagging.md
 ```
